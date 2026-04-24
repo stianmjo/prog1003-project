@@ -1,0 +1,18 @@
+<sisteNum> <ANTALL SONER MIDL>
+    <soneNummer> <beskrivelse>
+        <ANTALL BOLIGER/OPPDRAG>
+            <0 - LEILIGHET> <oppdragsnummer> <datoInnlagt>
+                <byggeaar> <bruttoareal> <antSoverom> <pris>
+                <eier>
+                <saksbehandler>
+                <gateadresse>
+                <postadresse>
+                <beskrivelse>
+            <1 - ENEBOLIG> <oppdragsnummer> <datoInnlagt>
+                <byggeaar> <bruttoareal> <antSoverom> <pris>
+                <eier>
+                <saksbehandler>
+                <gateadresse>
+                <postadresse>
+                <beskrivelse>
+                <kvadratmeter> <selveid>
